@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Asia Surf School</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f5f5;
+}
+
+/* ===== HEADER ===== */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #005f73;
+    color: white;
+    padding: 15px 10px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+header.shrink {
+    padding: 6px 10px;
+}
+
+header h1 {
+    margin: 6px 0;
+}
+
+header.shrink h1 {
+    font-size: 20px;
+}
+
+/* NAV */
+nav a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* HERO (BACKGROUND ONLY) */
+.hero {
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+
+    background-image: linear-gradient(
+        rgba(0,0,0,0.45),
+        rgba(0,0,0,0.45)
+    ), url("foto-surf.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero h2 {
+    font-size: 34px;
+}
+
+/* SECTION */
+.section {
+    max-width: 1100px;
+    margin: 30px auto;
+    background: white;
+    padding: 40px 20px;
+    border-radius: 10px;
+}
+
+/* PACKAGES */
+.packages {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 250px;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+    color: #005f73;
+}
+
+/* BUTTON */
+button {
+    background: #0a9396;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #94d2bd;
+    color: black;
+}
+
+/* FOOTER */
+footer {
+    background: #001219;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* WHATSAPP FLOAT */
+.wa-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 14px 18px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+</style>
+</head>
+
+<body>
+
+<header id="mainHeader">
+    <h1>Cakrawala Asia Surf School</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#packages">Lessons</a>
+        <a href="#booking">Book</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Learn Surfing Safely & Professionally</h2>
+    <p>Beginner • Intermediate • Professional Instructor</p>
+
+    <a href="https://wa.link/vhcqfd" target="_blank">
+        <button>Book via WhatsApp</button>
+    </a>
+</section>
+
+<section id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+        <strong>Cakrawala Asia Surf School</strong> provides safe, fun,
+        and professional surf lessons in Bali.
+    </p>
+</section>
+
+<section id="packages" class="section">
+    <h2>Surf Lessons</h2>
+    <div class="packages">
+        <div class="card">
+            <h3>Private Lesson</h3>
+            <p>One-on-one surf coaching.</p>
+            <a href="https://wa.link/vhcqfd"><button>Book</button></a>
+        </div>
+        <div class="card">
+            <h3>Semi Private</h3>
+            <p>2–3 persons.</p>
+            <a href="https://wa.link/vhcqfd"><button>Book</button></a>
+        </div>
+        <div class="card">
+            <h3>Group Lesson</h3>
+            <p>Friends or family.</p>
+            <a href="https://wa.link/vhcqfd"><button>Book</button></a>
+        </div>
+    </div>
+</section>
+
+<section id="booking" class="section">
+    <h2>Book Your Lesson</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="date" required>
+        <button>Send to WhatsApp</button>
+    </form>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>📍 Balangan • Dreamland • Jimbaran</p>
+    <a href="https://wa.link/vhcqfd"><button>Chat WhatsApp</button></a>
+</section>
+
+<footer>
+    © 2025 Cakrawala Asia Surf School
+</footer>
+
+<a href="https://wa.link/vhcqfd" class="wa-float">💬 WhatsApp</a>
+
+<script>
+window.addEventListener("scroll", function () {
+    document.getElementById("mainHeader")
+    .classList.toggle("shrink", window.scrollY > 80);
+});
+</script>
+
+</body>
+          </html>
